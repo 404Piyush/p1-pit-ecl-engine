@@ -25,6 +25,8 @@ from src.var_macro import fit_var, forecast_default_rate_path
 from src.reporting import build_reporting_schedule, simulate_reporting_panel, aggregate_stage_trend
 
 
+import utils.transport
+import utils.session
 FIG_DIR = ROOT / "reports" / "figures"
 NB_DIR = ROOT / "notebooks"
 FIG_DIR.mkdir(parents=True, exist_ok=True)
